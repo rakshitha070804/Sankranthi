@@ -1,1 +1,0 @@
-"""Sankranthi Pulse regional intelligence."""
